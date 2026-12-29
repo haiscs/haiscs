@@ -1,77 +1,5 @@
 # Hailey S.
 
-<details open>
-<summary><b>English</b></summary>
-
-**Hobbyist software developer, interested in optimization, performance and practical tools.**
-
-I like building programs that solve real problems, especially the ones that come from my own needs. I don't develop out of obligation, or to turn every project into a product. I simply enjoy it, and along the way I make tools that might be useful to other people too.
-
-I care most about software that is lightweight, efficient and well thought out. I believe a simple need shouldn't have to call for an expensive, heavy program full of features nobody needs.
-
-## What I'm into
-
-My main area of interest is gaming and the tools around it, though it isn't the only thing I build for.
-
-I tend to put performance, resource usage and simplicity first. That's why Rust and C++ are my languages of choice for most of my projects.
-
-## Selected work
-
-### [KPS-Counter](https://github.com/haiscs/KPS-Counter)
-
-My main project right now. A keys-per-second counter for Windows, made for osu! and rhythm games, that works with any game or program.
-
-It counts with an exact one-second window, reads input through Raw Input without hooking or injecting anything into the game, ignores key auto-repeat, and saves everything in portable profiles next to the `.exe`. It also has a tapping test with BPM and unstable rate, a live graph, an OBS output, and an English and Spanish interface.
-
-Written in Rust with Win32.
-
-[View repository](https://github.com/haiscs/KPS-Counter) · [Download latest release](https://github.com/haiscs/KPS-Counter/releases/latest)
-
-### [takeout-meta](https://github.com/haiscs/takeout-meta)
-
-Puts the dates, places and people from Google Takeout's `.json` files back into your photos and videos.
-
-It shows what would change before touching anything, only writes what is missing or different, and checks that the image itself stays identical before replacing a photo. It also fixes the file dates that Windows shows.
-
-Written in Rust with egui, in English and Spanish.
-
-[View repository](https://github.com/haiscs/takeout-meta) · [Download latest release](https://github.com/haiscs/takeout-meta/releases/latest)
-
-### [RAM-Cleaner](https://github.com/haiscs/RAM-Cleaner)
-
-Shows how Windows is using your physical memory, live, and lets you empty each part of it: working sets, the modified list and the standby list.
-
-It can clean by itself when available RAM drops below the percentage you choose, and it has a command line for scripts and Task Scheduler. A single `.exe` of under 400 KB, written in Rust with native Windows controls.
-
-[View repository](https://github.com/haiscs/RAM-Cleaner) · [Download latest release](https://github.com/haiscs/RAM-Cleaner/releases/latest)
-
-## Other projects
-
-- [CafeDeckPilot](https://github.com/haiscs/CafeDeckPilot): see and control your Wii U from a Windows PC over your own network. An Aroma plugin for the console and a Rust/Direct2D app, in the 13 languages of the Wii U.
-
-## Technical background
-
-- **Languages:** Rust, C++ and C
-
-## AI in my development
-
-Yes, I use AI as a support tool while I develop. It helps me explore solutions, review code, find problems and improve the overall quality of my projects.
-
-It isn't just a matter of asking it to read a repository or do all the work for me. I take an active part in development: I make the decisions, review the results and check that the solutions actually work. On local projects I also use AI tools that can work directly with the development environment and on the project's files.
-
-## How I work
-
-I don't feel a need to build just for the sake of building. I'd rather find something that interests me, understand what I need, and look for a solution that makes sense.
-
-I especially enjoy getting something to work efficiently without adding unnecessary complexity.
-
-In the end, I develop because I enjoy it. Everything else comes as a bonus.
-
-</details>
-
-<details>
-<summary><b>Español</b></summary>
-
 **Desarrolladora de software por hobby, interesada en la optimización, el rendimiento y las herramientas prácticas.**
 
 Me gusta desarrollar programas que resuelvan problemas reales, especialmente aquellos que nacen de mis propias necesidades. No desarrollo por obligación ni con el objetivo de convertir cada proyecto en un producto; simplemente disfruto hacerlo y, de paso, crear herramientas que quizás también puedan ser útiles para otras personas.
@@ -135,5 +63,3 @@ No tengo una necesidad de desarrollar por desarrollar. Prefiero encontrar algo q
 Disfruto especialmente cuando puedo conseguir que algo funcione de manera eficiente sin añadir complejidad innecesaria.
 
 Al final, desarrollo porque me gusta. Lo demás viene por añadidura.
-
-</details>
